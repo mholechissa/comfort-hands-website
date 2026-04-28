@@ -1,0 +1,224 @@
+import React from "react";
+import { motion } from "framer-motion";
+import { Heart, Home, Phone, Mail, MapPin, Car, Utensils, Sparkles, ShieldCheck, Clock, Users, ClipboardCheck, CalendarCheck } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+
+const PHONE = "415-996-6687";
+const EMAIL = "comforthandshomecare@gmail.com";
+
+const services = [
+  { icon: Users, title: "Companionship", text: "Warm conversation, emotional support, activities, and caring presence." },
+  { icon: Utensils, title: "Meal Preparation", text: "Simple meal planning, preparation, serving, and kitchen clean-up." },
+  { icon: Car, title: "Transportation & Errands", text: "Appointments, grocery shopping, pharmacy trips, and local errands." },
+  { icon: ClipboardCheck, title: "Medication Reminders", text: "Friendly reminders so clients stay on schedule with prescribed routines." },
+  { icon: Sparkles, title: "Light Housekeeping", text: "Laundry, dishes, tidying, organizing, and maintaining a comfortable home." },
+  { icon: Heart, title: "Personal Care Assistance", text: "Respectful support with daily living needs while preserving dignity." },
+];
+
+const steps = [
+  { icon: Phone, title: "Call or Text", text: "Tell us what kind of help your loved one needs." },
+  { icon: CalendarCheck, title: "Free Consultation", text: "We discuss schedule, care needs, safety, and family preferences." },
+  { icon: Home, title: "Care Begins", text: "Reliable, compassionate care begins at home with flexible scheduling." },
+];
+
+export default function ComfortHandsWebsite() {
+  return (
+    <div className="min-h-screen bg-white text-slate-900">
+      <header className="sticky top-0 z-50 border-b bg-white/90 backdrop-blur">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 md:px-8">
+          <div className="flex items-center gap-3">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-700 text-white shadow-md">
+              <Heart className="h-7 w-7" />
+            </div>
+            <div>
+              <p className="text-lg font-bold leading-tight text-blue-900">Comfort Hands</p>
+              <p className="text-xs font-semibold tracking-[0.25em] text-slate-500">HOME CARE, LLC</p>
+            </div>
+          </div>
+          <nav className="hidden items-center gap-7 text-sm font-medium text-slate-700 md:flex">
+            <a href="#services" className="hover:text-blue-700">Services</a>
+            <a href="#about" className="hover:text-blue-700">About</a>
+            <a href="#contact" className="hover:text-blue-700">Contact</a>
+          </nav>
+          <a href={`tel:${PHONE.replace(/-/g, "")}`}>
+            <Button className="rounded-full bg-blue-700 px-5 hover:bg-blue-800">
+              <Phone className="mr-2 h-4 w-4" /> Call Now
+            </Button>
+          </a>
+        </div>
+      </header>
+
+      <main>
+        <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-sky-100">
+          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-200/50 blur-3xl" />
+          <div className="absolute -bottom-20 -left-20 h-72 w-72 rounded-full bg-sky-200/60 blur-3xl" />
+
+          <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 md:grid-cols-2 md:px-8 md:py-24">
+            <motion.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
+              <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-blue-800 shadow-sm">
+                <ShieldCheck className="h-4 w-4" /> Trusted Non-Medical In-Home Care
+              </div>
+              <h1 className="max-w-2xl text-4xl font-extrabold tracking-tight text-blue-950 md:text-6xl">
+                Compassionate care in the comfort of home.
+              </h1>
+              <p className="mt-6 max-w-xl text-lg leading-8 text-slate-700">
+                Comfort Hands Home Care helps seniors live safely, comfortably, and independently with caring support for daily life.
+              </p>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <a href={`tel:${PHONE.replace(/-/g, "")}`}>
+                  <Button size="lg" className="w-full rounded-full bg-blue-700 px-7 hover:bg-blue-800 sm:w-auto">
+                    <Phone className="mr-2 h-5 w-5" /> {PHONE}
+                  </Button>
+                </a>
+                <a href={`mailto:${EMAIL}`}>
+                  <Button size="lg" variant="outline" className="w-full rounded-full border-blue-200 px-7 text-blue-800 hover:bg-blue-50 sm:w-auto">
+                    Free Consultation
+                  </Button>
+                </a>
+              </div>
+              <div className="mt-8 flex flex-wrap gap-4 text-sm font-medium text-slate-700">
+                <span className="flex items-center gap-2"><MapPin className="h-4 w-4 text-blue-700" /> Marin County</span>
+                <span className="flex items-center gap-2"><Clock className="h-4 w-4 text-blue-700" /> Flexible Scheduling</span>
+                <span className="flex items-center gap-2"><Heart className="h-4 w-4 text-blue-700" /> Family-Run Care</span>
+              </div>
+            </motion.div>
+
+            <motion.div initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.7 }} className="relative">
+              <div className="rounded-[2rem] bg-white p-3 shadow-2xl">
+                <div className="flex min-h-[430px] items-end rounded-[1.5rem] bg-gradient-to-br from-blue-100 to-blue-700 p-8">
+                  <div className="rounded-3xl bg-white/95 p-6 shadow-xl">
+                    <p className="text-sm font-bold uppercase tracking-widest text-blue-700">Our Promise</p>
+                    <h2 className="mt-2 text-3xl font-bold text-blue-950">We treat your loved ones like family.</h2>
+                    <p className="mt-4 leading-7 text-slate-700">
+                      Respectful care, dependable support, and peace of mind for families.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </section>
+
+        <section id="services" className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="font-semibold uppercase tracking-widest text-blue-700">Our Services</p>
+            <h2 className="mt-3 text-3xl font-bold text-blue-950 md:text-5xl">Support that makes daily life easier.</h2>
+            <p className="mt-5 text-lg leading-8 text-slate-600">
+              We provide non-medical home care services designed to support comfort, safety, dignity, and independence.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {services.map((service) => (
+              <Card key={service.title} className="rounded-3xl border-blue-100 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+                <CardContent className="p-7">
+                  <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-100 text-blue-700">
+                    <service.icon className="h-6 w-6" />
+                  </div>
+                  <h3 className="text-xl font-bold text-blue-950">{service.title}</h3>
+                  <p className="mt-3 leading-7 text-slate-600">{service.text}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </section>
+
+        <section id="about" className="bg-blue-950 py-16 text-white md:py-24">
+          <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 md:grid-cols-2 md:px-8">
+            <div>
+              <p className="font-semibold uppercase tracking-widest text-blue-200">Why Families Choose Us</p>
+              <h2 className="mt-3 text-3xl font-bold md:text-5xl">Reliable care from a family-run team.</h2>
+              <p className="mt-6 text-lg leading-8 text-blue-50">
+                Comfort Hands Home Care was created to serve seniors and families with kindness, dignity, and dependable support. We focus on non-medical care that helps loved ones remain at home with confidence.
+              </p>
+            </div>
+            <div className="grid gap-4 sm:grid-cols-2">
+              <div className="rounded-3xl bg-white/10 p-6">
+                <ShieldCheck className="h-8 w-8 text-blue-200" />
+                <h3 className="mt-4 text-xl font-bold">Trust & Respect</h3>
+                <p className="mt-2 text-blue-100">We serve with patience, privacy, and dignity.</p>
+              </div>
+              <div className="rounded-3xl bg-white/10 p-6">
+                <Clock className="h-8 w-8 text-blue-200" />
+                <h3 className="mt-4 text-xl font-bold">Flexible Hours</h3>
+                <p className="mt-2 text-blue-100">Part-time, regular weekly support, and family respite.</p>
+              </div>
+              <div className="rounded-3xl bg-white/10 p-6 sm:col-span-2">
+                <MapPin className="h-8 w-8 text-blue-200" />
+                <h3 className="mt-4 text-xl font-bold">Serving Marin County</h3>
+                <p className="mt-2 text-blue-100">Novato, San Rafael, and surrounding areas.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
+          <div className="text-center">
+            <p className="font-semibold uppercase tracking-widest text-blue-700">How It Works</p>
+            <h2 className="mt-3 text-3xl font-bold text-blue-950 md:text-5xl">Simple steps to begin care.</h2>
+          </div>
+          <div className="mt-12 grid gap-6 md:grid-cols-3">
+            {steps.map((step, index) => (
+              <div key={step.title} className="rounded-3xl border border-blue-100 bg-white p-7 shadow-sm">
+                <div className="mb-5 flex items-center justify-between">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-700 text-white">
+                    <step.icon className="h-6 w-6" />
+                  </div>
+                  <span className="text-4xl font-black text-blue-100">0{index + 1}</span>
+                </div>
+                <h3 className="text-xl font-bold text-blue-950">{step.title}</h3>
+                <p className="mt-3 leading-7 text-slate-600">{step.text}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section id="contact" className="bg-gradient-to-br from-blue-50 to-white py-16 md:py-24">
+          <div className="mx-auto max-w-5xl px-4 md:px-8">
+            <div className="rounded-[2rem] bg-white p-8 shadow-xl md:p-12">
+              <div className="grid gap-10 md:grid-cols-2">
+                <div>
+                  <p className="font-semibold uppercase tracking-widest text-blue-700">Free Consultation</p>
+                  <h2 className="mt-3 text-3xl font-bold text-blue-950 md:text-5xl">Ready to talk about care?</h2>
+                  <p className="mt-5 text-lg leading-8 text-slate-600">
+                    Call, text, or email us today. We will listen to your needs and help you choose a schedule that works for your family.
+                  </p>
+                </div>
+                <div className="space-y-4">
+                  <a href={`tel:${PHONE.replace(/-/g, "")}`} className="flex items-center gap-4 rounded-2xl border border-blue-100 p-5 hover:bg-blue-50">
+                    <Phone className="h-6 w-6 text-blue-700" />
+                    <div>
+                      <p className="text-sm text-slate-500">Call/Text</p>
+                      <p className="text-lg font-bold text-blue-950">{PHONE}</p>
+                    </div>
+                  </a>
+                  <a href={`mailto:${EMAIL}`} className="flex items-center gap-4 rounded-2xl border border-blue-100 p-5 hover:bg-blue-50">
+                    <Mail className="h-6 w-6 text-blue-700" />
+                    <div>
+                      <p className="text-sm text-slate-500">Email</p>
+                      <p className="text-lg font-bold text-blue-950">{EMAIL}</p>
+                    </div>
+                  </a>
+                  <div className="flex items-center gap-4 rounded-2xl border border-blue-100 p-5">
+                    <MapPin className="h-6 w-6 text-blue-700" />
+                    <div>
+                      <p className="text-sm text-slate-500">Service Area</p>
+                      <p className="text-lg font-bold text-blue-950">Marin County</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer className="bg-blue-950 px-4 py-8 text-center text-blue-100 md:px-8">
+        <p className="font-semibold">Comfort Hands Home Care, LLC</p>
+        <p className="mt-2 text-sm">Non-medical in-home care for seniors. Serving Novato, San Rafael, and Marin County.</p>
+        <p className="mt-4 text-xs text-blue-200">© 2026 Comfort Hands Home Care, LLC. All rights reserved.</p>
+      </footer>
+    </div>
+  );
+}

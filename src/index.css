@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f6f9fb;
+  color: #1f2937;
+}
+
+.site {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0f5f73, #2c7a7b);
+  color: white;
+  padding: 70px 30px;
+  border-radius: 0 0 35px 35px;
+}
+
+.hero h1 {
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 650px;
+}
+
+.callBtn {
+  display: inline-block;
+  margin-top: 20px;
+  background: white;
+  color: #0f5f73;
+  padding: 14px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  background: white;
+  margin: 25px 15px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+h2 {
+  color: #0f5f73;
+  font-size: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: #e6f4f5;
+  padding: 20px;
+  border-radius: 16px;
+  font-weight: bold;
+  color: #0f5f73;
+  border-left: 5px solid #2c7a7b;
+}
+
+.about p,
+section p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #6b7280;
+}
